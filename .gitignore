@@ -1,0 +1,8 @@
+**/bin/
+**/obj/
+.vs/
+*.user
+*.suo
+safevault.db
+safevault.db-shm
+safevault.db-wal
